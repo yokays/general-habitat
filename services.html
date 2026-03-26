@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez les services de Général Habitat : toiture, couverture, réparation, nettoyage, isolation, ravalement de façade en Loire-Atlantique.">
+  <title>Nos Services — Général Habitat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="14" width="12" height="30" rx="2" fill="#4CAF50"/>
+            <path d="M12 20 L28 6 L44 20 L44 44 L12 44 Z" fill="#5A6474"/>
+            <path d="M12 20 L28 6 L44 20" fill="none" stroke="#1B2F5E" stroke-width="3"/>
+            <polygon points="28,10 25,13 28,12 31,13" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-general">Général</span>
+          <span class="logo-habitat">Habitat</span>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li class="dropdown">
+            <a href="services.html" class="active">Services</a>
+            <ul class="dropdown-menu">
+              <li><a href="services.html#toiture">Toiture & Couverture</a></li>
+              <li><a href="services.html#reparation">Réparation & Étanchéité</a></li>
+              <li><a href="services.html#nettoyage">Nettoyage de Toiture</a></li>
+              <li><a href="services.html#isolation">Isolation & Combles</a></li>
+              <li><a href="services.html#ravalement">Ravalement & Façade</a></li>
+            </ul>
+          </li>
+          <li><a href="apropos.html">À Propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-overlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Nos Services</h1>
+      <p>Une gamme complète de prestations pour protéger et embellir votre habitat</p>
+    </div>
+  </section>
+
+  <!-- Services Tabs -->
+  <section class="services-tabs">
+    <div class="container">
+      <div class="tabs-nav fade-in">
+        <button class="tab-btn active" data-tab="toiture"><i class="fa-solid fa-house-chimney"></i> Toiture</button>
+        <button class="tab-btn" data-tab="reparation"><i class="fa-solid fa-screwdriver-wrench"></i> Réparation</button>
+        <button class="tab-btn" data-tab="nettoyage"><i class="fa-solid fa-broom"></i> Nettoyage</button>
+        <button class="tab-btn" data-tab="isolation"><i class="fa-solid fa-temperature-arrow-down"></i> Isolation</button>
+        <button class="tab-btn" data-tab="ravalement"><i class="fa-solid fa-building"></i> Ravalement</button>
+      </div>
+
+      <!-- Tab 1: Toiture & Couverture -->
+      <div id="toiture" class="tab-content active">
+        <div class="service-detail">
+          <div class="service-detail-icon">
+            <img src="Toiture-realise-par-Ta-Couverture-a-Nantes2-_1_-1-1-scaled-1.webp" alt="Pose de toiture en ardoise à Nantes" loading="lazy">
+          </div>
+          <div class="service-detail-info">
+            <h3>Toiture & Couverture</h3>
+            <p>Que ce soit pour une construction neuve ou une rénovation, notre équipe de couvreurs qualifiés assure la pose et le remplacement de tous types de couvertures. Nous travaillons avec les meilleurs matériaux pour garantir la durabilité et l'esthétique de votre toiture.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Pose et remplacement de toiture complète</li>
+              <li><i class="fa-solid fa-check"></i> Couverture en tuiles, ardoises, zinc et bac acier</li>
+              <li><i class="fa-solid fa-check"></i> Réfection complète ou partielle de couverture</li>
+              <li><i class="fa-solid fa-check"></i> Charpente et ossature bois</li>
+              <li><i class="fa-solid fa-check"></i> Zinguerie : gouttières, chéneaux, descentes</li>
+              <li><i class="fa-solid fa-check"></i> Pose de fenêtres de toit et lucarnes</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Réparation & Étanchéité -->
+      <div id="reparation" class="tab-content">
+        <div class="service-detail">
+          <div class="service-detail-icon">
+            <img src="5a69af3806a3535368704324567435a2.jpeg" alt="Réparation de toiture en ardoise avec Velux" loading="lazy">
+          </div>
+          <div class="service-detail-info">
+            <h3>Réparation & Étanchéité</h3>
+            <p>Une fuite, un dégât des eaux, une toiture endommagée après une tempête ? Nous intervenons rapidement pour diagnostiquer le problème et effectuer les réparations nécessaires. Notre expertise en étanchéité garantit une protection durable de votre habitat.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Recherche et réparation de fuites</li>
+              <li><i class="fa-solid fa-check"></i> Étanchéité de terrasse et toiture plate</li>
+              <li><i class="fa-solid fa-check"></i> Réparation après tempête ou grêle</li>
+              <li><i class="fa-solid fa-check"></i> Traitement anti-mousse et hydrofuge</li>
+              <li><i class="fa-solid fa-check"></i> Remplacement de tuiles et ardoises cassées</li>
+              <li><i class="fa-solid fa-check"></i> Réparation de charpente endommagée</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Nettoyage de Toiture -->
+      <div id="nettoyage" class="tab-content">
+        <div class="service-detail">
+          <div class="service-detail-icon">
+            <img src="5356-moussage-de-toiture-hero-st.webp" alt="Nettoyage et démoussage de toiture" loading="lazy">
+          </div>
+          <div class="service-detail-info">
+            <h3>Nettoyage de Toiture</h3>
+            <p>Le nettoyage régulier de votre toiture est essentiel pour préserver son apparence et sa longévité. Nous utilisons des techniques adaptées à chaque type de couverture pour éliminer mousses, lichens et salissures sans endommager vos matériaux.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Nettoyage haute pression adapté</li>
+              <li><i class="fa-solid fa-check"></i> Démoussage et application de désherbant</li>
+              <li><i class="fa-solid fa-check"></i> Traitement préventif longue durée</li>
+              <li><i class="fa-solid fa-check"></i> Nettoyage de gouttières et descentes</li>
+              <li><i class="fa-solid fa-check"></i> Application d'hydrofuge protecteur</li>
+              <li><i class="fa-solid fa-check"></i> Entretien annuel et contrat de maintenance</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 4: Isolation & Combles -->
+      <div id="isolation" class="tab-content">
+        <div class="service-detail">
+          <div class="service-detail-icon">
+            <img src="creation-toiture-nantes.jpg" alt="Toiture avec fenêtres de toit Velux" loading="lazy">
+          </div>
+          <div class="service-detail-info">
+            <h3>Isolation & Combles</h3>
+            <p>Une bonne isolation de votre toiture permet de réduire significativement vos factures énergétiques et d'améliorer le confort de votre habitat. Certifiés RGE, nous vous accompagnons pour bénéficier des aides à la rénovation énergétique.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Isolation des combles perdus</li>
+              <li><i class="fa-solid fa-check"></i> Isolation sous toiture (technique sarking)</li>
+              <li><i class="fa-solid fa-check"></i> Pose de fenêtres de toit (Velux)</li>
+              <li><i class="fa-solid fa-check"></i> Amélioration de la performance énergétique</li>
+              <li><i class="fa-solid fa-check"></i> Aménagement de combles</li>
+              <li><i class="fa-solid fa-check"></i> Accompagnement pour les aides financières (MaPrimeRénov')</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 5: Ravalement & Façade -->
+      <div id="ravalement" class="tab-content">
+        <div class="service-detail">
+          <div class="service-detail-icon">
+            <img src="162f7250-ff61-42d1-9a44-e48fb03d6bad-card.webp" alt="Ravalement de façade avec échafaudage" loading="lazy">
+          </div>
+          <div class="service-detail-info">
+            <h3>Ravalement & Façade</h3>
+            <p>La façade est la première impression de votre habitation. Nous proposons des solutions complètes de nettoyage, rénovation et protection pour redonner à vos murs extérieurs leur éclat d'origine tout en les protégeant durablement.</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Nettoyage et ravalement de façade</li>
+              <li><i class="fa-solid fa-check"></i> Enduits et peinture extérieure</li>
+              <li><i class="fa-solid fa-check"></i> Traitement des fissures et microfissures</li>
+              <li><i class="fa-solid fa-check"></i> Hydrofugation et protection durable</li>
+              <li><i class="fa-solid fa-check"></i> Rénovation de joints et maçonnerie</li>
+              <li><i class="fa-solid fa-check"></i> Isolation thermique par l'extérieur (ITE)</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Un projet de toiture ou rénovation ?</h2>
+      <p>Contactez-nous pour un devis gratuit et personnalisé. Notre équipe est à votre écoute.</p>
+      <a href="contact.html" class="btn btn-secondary">Demander un Devis Gratuit</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <a href="index.html" class="logo">
+            <div class="logo-text">
+              <span class="logo-general">Général</span>
+              <span class="logo-habitat">Habitat</span>
+            </div>
+          </a>
+          <p>Nettoyage · Couverture · Habitat</p>
+          <p>Votre partenaire de confiance pour tous vos travaux de toiture et de rénovation en Loire-Atlantique depuis plus de 20 ans.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Liens rapides</h4>
+          <ul>
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Accueil</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="apropos.html"><i class="fa-solid fa-chevron-right"></i> À Propos</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Nos Services</h4>
+          <ul>
+            <li><a href="services.html#toiture"><i class="fa-solid fa-chevron-right"></i> Toiture & Couverture</a></li>
+            <li><a href="services.html#reparation"><i class="fa-solid fa-chevron-right"></i> Réparation & Étanchéité</a></li>
+            <li><a href="services.html#nettoyage"><i class="fa-solid fa-chevron-right"></i> Nettoyage de Toiture</a></li>
+            <li><a href="services.html#isolation"><i class="fa-solid fa-chevron-right"></i> Isolation & Combles</a></li>
+            <li><a href="services.html#ravalement"><i class="fa-solid fa-chevron-right"></i> Ravalement & Façade</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>ZI Atlantis, 151 Rue du Moulin de la Rousselière, 44800 Saint-Herblain</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:0780488674">07 80 48 86 74</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Lun–Ven : 8h–18h<br>Sam : 9h–12h</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Général Habitat — Tous droits réservés</p>
+        <div class="footer-legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call Button (Mobile) -->
+  <a href="tel:0780488674" class="floating-call">
+    <i class="fa-solid fa-phone"></i> Appeler
+  </a>
+
+  <script src="main.js"></script>
+  <script>
+    // Activate tab from URL hash
+    document.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (hash) {
+        const targetBtn = document.querySelector(`.tab-btn[data-tab="${hash}"]`);
+        if (targetBtn) {
+          targetBtn.click();
+          setTimeout(() => {
+            const tabsSection = document.querySelector('.services-tabs');
+            if (tabsSection) {
+              const headerHeight = document.querySelector('.site-header').offsetHeight;
+              window.scrollTo({ top: tabsSection.offsetTop - headerHeight, behavior: 'smooth' });
+            }
+          }, 100);
+        }
+      }
+    });
+  </script>
+</body>
+</html>

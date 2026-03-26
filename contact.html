@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez Général Habitat pour un devis gratuit. Couverture, toiture, nettoyage et rénovation en Loire-Atlantique. Tél : 07 80 48 86 74.">
+  <title>Contact — Général Habitat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="14" width="12" height="30" rx="2" fill="#4CAF50"/>
+            <path d="M12 20 L28 6 L44 20 L44 44 L12 44 Z" fill="#5A6474"/>
+            <path d="M12 20 L28 6 L44 20" fill="none" stroke="#1B2F5E" stroke-width="3"/>
+            <polygon points="28,10 25,13 28,12 31,13" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-general">Général</span>
+          <span class="logo-habitat">Habitat</span>
+        </div>
+      </a>
+
+      <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li class="dropdown">
+            <a href="services.html">Services</a>
+            <ul class="dropdown-menu">
+              <li><a href="services.html#toiture">Toiture & Couverture</a></li>
+              <li><a href="services.html#reparation">Réparation & Étanchéité</a></li>
+              <li><a href="services.html#nettoyage">Nettoyage de Toiture</a></li>
+              <li><a href="services.html#isolation">Isolation & Combles</a></li>
+              <li><a href="services.html#ravalement">Ravalement & Façade</a></li>
+            </ul>
+          </li>
+          <li><a href="apropos.html">À Propos</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-primary">Devis Gratuit</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-overlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contactez-nous</h1>
+      <p>Demandez votre devis gratuit ou posez-nous vos questions</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Form -->
+        <div class="contact-form fade-in">
+          <h2 style="font-size:1.4rem; margin-bottom:8px;">Demande de Devis Gratuit</h2>
+          <p style="margin-bottom:28px; font-size:0.9rem;">Remplissez le formulaire ci-dessous et nous vous recontacterons sous 48h.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="lastname">Nom <span class="required">*</span></label>
+                <input type="text" id="lastname" name="lastname" placeholder="Votre nom" required>
+                <p class="error-message"></p>
+              </div>
+              <div class="form-group">
+                <label for="firstname">Prénom <span class="required">*</span></label>
+                <input type="text" id="firstname" name="firstname" placeholder="Votre prénom" required>
+                <p class="error-message"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Téléphone <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="06 12 34 56 78" required>
+                <p class="error-message"></p>
+              </div>
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="votre@email.fr" required>
+                <p class="error-message"></p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Adresse du chantier</label>
+              <input type="text" id="address" name="address" placeholder="Adresse complète du chantier">
+              <p class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Type de prestation <span class="required">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">— Sélectionnez un service —</option>
+                <option value="toiture">Toiture & Couverture</option>
+                <option value="reparation">Réparation & Étanchéité</option>
+                <option value="nettoyage">Nettoyage de Toiture</option>
+                <option value="isolation">Isolation & Combles</option>
+                <option value="ravalement">Ravalement & Façade</option>
+              </select>
+              <p class="error-message"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre besoin..."></textarea>
+              <p class="error-message"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              <i class="fa-solid fa-paper-plane"></i> Envoyer ma demande
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info Side -->
+        <div class="contact-info-side fade-in">
+          <div class="contact-info-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Téléphone</h4>
+              <a href="tel:0780488674"><strong>07 80 48 86 74</strong></a>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Adresse</h4>
+              <p>ZI Atlantis, 151 Rue du Moulin de la Rousselière<br>44800 Saint-Herblain</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <h4>Horaires</h4>
+              <p>Lundi – Vendredi : 8h – 18h<br>Samedi : 9h – 12h<br>Dimanche : Fermé</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Devis gratuit</h4>
+              <p>Réponse garantie sous 48h. Intervention sur toute la Loire-Atlantique.</p>
+            </div>
+          </div>
+
+          <!-- Google Maps -->
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2709.5!2d-1.6364!3d47.2285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4805ec44e3b5c8b7%3A0x0!2sZI+Atlantis+Saint-Herblain!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localisation Général Habitat - Saint-Herblain">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <a href="index.html" class="logo">
+            <div class="logo-text">
+              <span class="logo-general">Général</span>
+              <span class="logo-habitat">Habitat</span>
+            </div>
+          </a>
+          <p>Nettoyage · Couverture · Habitat</p>
+          <p>Votre partenaire de confiance pour tous vos travaux de toiture et de rénovation en Loire-Atlantique depuis plus de 20 ans.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Liens rapides</h4>
+          <ul>
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Accueil</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="apropos.html"><i class="fa-solid fa-chevron-right"></i> À Propos</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Nos Services</h4>
+          <ul>
+            <li><a href="services.html#toiture"><i class="fa-solid fa-chevron-right"></i> Toiture & Couverture</a></li>
+            <li><a href="services.html#reparation"><i class="fa-solid fa-chevron-right"></i> Réparation & Étanchéité</a></li>
+            <li><a href="services.html#nettoyage"><i class="fa-solid fa-chevron-right"></i> Nettoyage de Toiture</a></li>
+            <li><a href="services.html#isolation"><i class="fa-solid fa-chevron-right"></i> Isolation & Combles</a></li>
+            <li><a href="services.html#ravalement"><i class="fa-solid fa-chevron-right"></i> Ravalement & Façade</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>ZI Atlantis, 151 Rue du Moulin de la Rousselière, 44800 Saint-Herblain</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:0780488674">07 80 48 86 74</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <span>Lun–Ven : 8h–18h<br>Sam : 9h–12h</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Général Habitat — Tous droits réservés</p>
+        <div class="footer-legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call Button (Mobile) -->
+  <a href="tel:0780488674" class="floating-call">
+    <i class="fa-solid fa-phone"></i> Appeler
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
